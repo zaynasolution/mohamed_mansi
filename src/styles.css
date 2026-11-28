@@ -48,7 +48,8 @@ p { line-height: 1.75; }
 .header-inner { min-height: 87px; display: flex; align-items: center; gap: 32px; }
 .brand { display: inline-flex; align-items: center; gap: 14px; flex-shrink: 0; }
 .monogram { font-family: var(--serif); font-size: 1.15rem; letter-spacing: -.06em; display: grid; place-items: center; border: 1px solid #b6a080; width: 47px; height: 47px; }
-.brand-name { font-size: .9rem; font-weight: 500; }
+.site-header .brand { min-width: 0; flex-shrink: 1; }
+.brand-name { display: block; font-size: .9rem; font-weight: 500; line-height: 1.4; }
 .main-nav { margin-inline-start: auto; display: flex; align-items: center; gap: 25px; }
 .main-nav a { position: relative; font-size: .875rem; line-height: 1.5; padding-block: 13px; color: #4d5b64; transition: color .2s ease; white-space: nowrap; }
 .main-nav a:hover, .main-nav a[aria-current] { color: var(--navy); }
@@ -56,7 +57,7 @@ p { line-height: 1.75; }
 .main-nav a:hover::after, .main-nav a[aria-current]::after { width: 100%; }
 .main-nav .nav-contact { border: 1px solid #c6c9c4; padding: 10px 17px; color: var(--navy); border-radius: 3px; }
 .main-nav .nav-contact:hover { background: #eeeee7; }
-.header-controls { display: flex; align-items: center; gap: 10px; }
+.header-controls { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 .language-switch { display: flex; align-items: center; gap: 8px; direction: ltr; white-space: nowrap; }
 .language-switch button { min-height: 44px; padding: 8px 2px; background: none; font-size: .875rem; color: #6d7478; }
 .language-switch button[lang='ar'] { font-family: 'IBM Plex Sans Arabic', sans-serif; }
@@ -218,7 +219,6 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
 @media (max-width: 1180px) {
   .container { width: calc(100% - 72px); }
   .header-inner { gap: 23px; }
-  .brand-name { display: none; }
   .main-nav { gap: 21px; }
   .hero-grid { gap: 5%; grid-template-columns: minmax(0, 1fr) 25%; }
   .industry-grid > div + div { padding-inline-start: 18px; }
@@ -282,7 +282,7 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
   .header-inner { min-height: 72px; gap: 10px; }
   .header-controls { gap: 13px; }
   .monogram { width: 40px; height: 40px; font-size: 1.05rem; }
-  .brand-name { display: none; }
+  .brand-name { max-width: 9rem; font-size: .8125rem; }
   .language-switch { gap: 7px; }
   .language-switch button { font-size: .8125rem; }
   .hero { padding-top: 29px; }

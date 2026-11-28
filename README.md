@@ -1,4 +1,4 @@
-# Mohamed Ismail Ahmed portfolio
+# Mohamed Ismail Mansi portfolio
 
 A bilingual React, TypeScript, and Vite portfolio with English/Arabic layouts and Motion animations.
 

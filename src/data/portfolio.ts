@@ -1,6 +1,7 @@
 /**
  * PORTFOLIO CONTENT — edit profile details, translations, and contact links here.
  * Source: Mohamed Ismail Ahmed I Executive Financial Portfolio.pdf.
+ * Display name updated to Mohamed Ismail Mansi at the owner's request.
  * Experience: p.3; expertise: pp.2–7,9; tools/education: p.8; contact: p.10.
  * No employment dates or certification completion are established in the PDF.
  * Company names in Arabic are transliterations, not verified legal names.
@@ -59,19 +60,19 @@ type Content = {
 
 export const content: Record<Language, Content> = {
   en: {
-    name: 'Mohamed Ismail Ahmed',
-    nameLines: ['Mohamed', 'Ismail Ahmed'],
-    shortName: 'Mohamed Ismail',
-    monogram: 'MIA',
+    name: 'Mohamed Ismail Mansi',
+    nameLines: ['Mohamed', 'Ismail Mansi'],
+    shortName: 'Mohamed Ismail Mansi',
+    monogram: 'MIM',
     roles: ['Finance Manager', 'Financial Controller'],
     location: 'Riyadh, Saudi Arabia',
     meta: {
-      title: 'Mohamed Ismail Ahmed | Finance Manager & Financial Controller',
-      description: 'Explore Mohamed Ismail Ahmed’s experience in strategic finance, financial planning, IFRS reporting, and financial control across Saudi Arabia and Egypt. Based in Riyadh.',
+      title: 'Mohamed Ismail Mansi | Finance Manager & Financial Controller',
+      description: 'Explore Mohamed Ismail Mansi’s experience in strategic finance, financial planning, IFRS reporting, and financial control across Saudi Arabia and Egypt. Based in Riyadh.',
       locale: 'en_US',
-      imageAlt: 'Mohamed Ismail Ahmed — Finance Manager and Financial Controller, Riyadh',
+      imageAlt: 'Mohamed Ismail Mansi — Finance Manager and Financial Controller, Riyadh',
     },
-    a11y: { skip: 'Skip to main content', home: 'Mohamed Ismail Ahmed, home', navigation: 'Main navigation', language: 'Select language', openMenu: 'Open navigation menu', closeMenu: 'Close navigation menu', email: 'Email Mohamed Ismail Ahmed', phone: 'Call', backToTop: 'Back to the top of the page' },
+    a11y: { skip: 'Skip to main content', home: 'Mohamed Ismail Mansi, home', navigation: 'Main navigation', language: 'Select language', openMenu: 'Open navigation menu', closeMenu: 'Close navigation menu', email: 'Email Mohamed Ismail Mansi', phone: 'Call', backToTop: 'Back to the top of the page' },
     nav: [{ id: 'about', label: 'About' }, { id: 'experience', label: 'Experience' }, { id: 'expertise', label: 'Expertise' }, { id: 'education', label: 'Education' }],
     hero: {
       eyebrow: 'Executive financial portfolio',
@@ -131,7 +132,7 @@ export const content: Record<Language, Content> = {
       introduction: 'For professional opportunities and conversations about financial leadership, send a message or get in touch directly.',
       emailLabel: 'Email', phoneLabel: 'Mobile', locationLabel: 'Based in', action: 'Start a conversation',
       form: {
-        title: 'Send a message', subject: 'New portfolio enquiry — Mohamed Ismail Ahmed', required: 'All fields are required.', name: 'Name', namePlaceholder: 'Your full name',
+        title: 'Send a message', subject: 'New portfolio enquiry — Mohamed Ismail Mansi', required: 'All fields are required.', name: 'Name', namePlaceholder: 'Your full name',
         phone: 'Phone number', phonePlaceholder: '+966 5X XXX XXXX', city: 'City in Saudi Arabia', cityPlaceholder: 'Search or enter your city',
         cityHint: 'Search in English or Arabic, or type your city.', cityLoading: 'Loading cities…',
         cityUnavailable: 'City suggestions are unavailable. You can still type your city.',
@@ -151,10 +152,10 @@ export const content: Record<Language, Content> = {
     footer: { descriptor: 'Finance with perspective.', backToTop: 'Back to top', copyright: 'All rights reserved.' },
   },
   ar: {
-    name: 'محمد إسماعيل أحمد', nameLines: ['محمد', 'إسماعيل أحمد'], shortName: 'محمد إسماعيل', monogram: 'م إ أ',
+    name: 'محمد إسماعيل منسي', nameLines: ['محمد', 'إسماعيل منسي'], shortName: 'محمد إسماعيل منسي', monogram: 'م إ م',
     roles: ['مدير مالي', 'مراقب مالي'], location: 'الرياض، المملكة العربية السعودية',
-    meta: { title: 'محمد إسماعيل أحمد | مدير مالي ومراقب مالي', description: 'تعرّف على خبرات محمد إسماعيل أحمد في الإدارة المالية والتخطيط وإعداد التقارير والرقابة المالية، عبر قطاعات متنوعة في السعودية ومصر. مقيم في الرياض.', locale: 'ar_SA', imageAlt: 'محمد إسماعيل أحمد — مدير مالي ومراقب مالي، الرياض' },
-    a11y: { skip: 'انتقل إلى المحتوى الرئيسي', home: 'محمد إسماعيل أحمد، الصفحة الرئيسية', navigation: 'التنقل الرئيسي', language: 'اختر اللغة', openMenu: 'افتح قائمة التنقل', closeMenu: 'أغلق قائمة التنقل', email: 'راسل محمد إسماعيل أحمد عبر البريد الإلكتروني', phone: 'اتصل على', backToTop: 'العودة إلى أعلى الصفحة' },
+    meta: { title: 'محمد إسماعيل منسي | مدير مالي ومراقب مالي', description: 'تعرّف على خبرات محمد إسماعيل منسي في الإدارة المالية والتخطيط وإعداد التقارير والرقابة المالية، عبر قطاعات متنوعة في السعودية ومصر. مقيم في الرياض.', locale: 'ar_SA', imageAlt: 'محمد إسماعيل منسي — مدير مالي ومراقب مالي، الرياض' },
+    a11y: { skip: 'انتقل إلى المحتوى الرئيسي', home: 'محمد إسماعيل منسي، الصفحة الرئيسية', navigation: 'التنقل الرئيسي', language: 'اختر اللغة', openMenu: 'افتح قائمة التنقل', closeMenu: 'أغلق قائمة التنقل', email: 'راسل محمد إسماعيل منسي عبر البريد الإلكتروني', phone: 'اتصل على', backToTop: 'العودة إلى أعلى الصفحة' },
     nav: [{ id: 'about', label: 'نبذة عني' }, { id: 'experience', label: 'الخبرات' }, { id: 'expertise', label: 'مجالات التخصص' }, { id: 'education', label: 'التعليم' }],
     hero: { eyebrow: 'الملف المهني في الإدارة المالية', introduction: 'رؤية مالية واضحة تدعم القرار، من خلال التخطيط الاستراتيجي، والتقارير الموثوقة، والرقابة المالية الفعّالة.', experience: 'استعرض الخبرات', contact: 'تواصل معي', imageAlt: 'رسم توضيحي لآلة حاسبة ودفتر حسابات مفتوح وقلم ذهبي', imageCaption: 'دقّة في التفاصيل. وضوح في الرؤية.', pillars: ['الإدارة المالية الاستراتيجية', 'التخطيط المالي', 'الأداء والرقابة'] },
     about: { eyebrow: 'الرؤية المهنية', title: 'أسس مالية راسخة.\nقرارات مدروسة.', paragraphs: ['قيادة مالية تنطلق من فهم طبيعة الأعمال وما وراء الأرقام. تمتد خبرتي إلى قطاعات السيارات والمقاولات والتطوير العقاري والتجارة في المملكة العربية السعودية ومصر.', 'أجمع بين إعداد التقارير المالية وإدارة التدفقات النقدية والموازنات والتحليل المالي، مع تطوير الضوابط الداخلية؛ لتزويد الإدارة العليا بمعلومات موثوقة تدعم التخطيط وتقييم الأداء واتخاذ القرار.'], principle: 'معلومات موثوقة.\nرؤية واضحة.', principleLabel: 'نهجي في القيادة المالية' },
@@ -196,7 +197,7 @@ export const content: Record<Language, Content> = {
       introduction: 'للفرص المهنية ومناقشة مجالات القيادة المالية، يسعدني استقبال رسالتكم أو تواصلكم مباشرة.',
       emailLabel: 'البريد الإلكتروني', phoneLabel: 'الجوال', locationLabel: 'مقر الإقامة', action: 'ابدأ التواصل',
       form: {
-        title: 'أرسل رسالة', subject: 'رسالة جديدة من الملف المهني — محمد إسماعيل أحمد', required: 'جميع الحقول مطلوبة.', name: 'الاسم', namePlaceholder: 'الاسم الكامل',
+        title: 'أرسل رسالة', subject: 'رسالة جديدة من الملف المهني — محمد إسماعيل منسي', required: 'جميع الحقول مطلوبة.', name: 'الاسم', namePlaceholder: 'الاسم الكامل',
         phone: 'رقم الجوال', phonePlaceholder: '+966 5X XXX XXXX', city: 'المدينة في السعودية', cityPlaceholder: 'ابحث عن مدينتك أو اكتب اسمها',
         cityHint: 'ابحث بالعربية أو الإنجليزية، أو اكتب اسم مدينتك.', cityLoading: 'جارٍ تحميل المدن…',
         cityUnavailable: 'تعذّر تحميل اقتراحات المدن. يمكنك كتابة اسم مدينتك مباشرة.',

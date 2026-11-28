@@ -43,7 +43,6 @@ export function Header({ language, setLanguage }: { language: Language; setLangu
     }}>
       <div className="container header-inner">
         <a className="brand" href="#home" aria-label={text.a11y.home} onClick={() => setMenuOpen(false)}>
-          <span className="monogram" aria-hidden="true">{text.monogram}</span>
           <span className="brand-name">{text.shortName}</span>
         </a>
         <nav id="main-navigation" className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label={text.a11y.navigation}>
