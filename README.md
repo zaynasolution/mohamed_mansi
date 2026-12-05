@@ -1,4 +1,4 @@
-# Mohamed Ismail Mansi portfolio
+# Mohamed Ismail Mansy portfolio
 
 A bilingual React, TypeScript, and Vite portfolio with English/Arabic layouts and Motion animations.
 
@@ -21,6 +21,14 @@ The production output is in `dist/`.
 ## Edit content
 
 Profile details, contact links, translations, form labels, and the Formspree endpoint are in `src/data/portfolio.ts`.
+
+Course contact buttons open an email addressed to Mansy with the selected course in the subject.
+
+## SEO
+
+Titles, descriptions, social metadata, and structured data for the services and courses share the same bilingual content source. Set `profile.siteUrl` to the final public HTTPS URL before building to generate the canonical URL, absolute social image URLs, and sitemap. The build also generates `robots.txt`.
+
+Run `powershell -ExecutionPolicy Bypass -File scripts/generate-social.ps1` after changing the name or roles to refresh both sharing images.
 
 ## Contact form
 

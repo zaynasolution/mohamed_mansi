@@ -109,31 +109,15 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
 .industry-grid > div + div { border-inline-start: 1px solid var(--line); padding-inline-start: 27px; }
 .industry-item { display: flex; align-items: center; gap: 13px; padding-block: 6px; font-size: .9375rem; font-weight: 500; }
 .industry-item .icon { color: #8f7957; width: 27px; height: 27px; }
-.experience { background: #f1f2ee; }
-.experience-grid { display: grid; grid-template-columns: .85fr 1.4fr; gap: 10%; align-items: start; }
-.experience-intro { position: sticky; top: 145px; }
-.section-ornament { display: block; height: 1px; width: 75px; background: linear-gradient(to right, var(--gold), #98724222); margin-top: 35px; }
-.experience-list { padding-inline-start: 28px; border-inline-start: 1px solid #c6cfc9; }
-.experience-card { padding-block: 0 29px; position: relative; }
-.experience-list > div + div .experience-card { padding-top: 30px; border-top: 1px solid #d3d8d1; }
-.experience-marker { position: absolute; width: 9px; height: 9px; border: 2px solid #8a7756; background: #f1f2ee; border-radius: 50%; inset-inline-start: -33px; top: 8px; }
-.experience-list > div + div .experience-marker { top: 38px; }
-.job-topline { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
-.job-role { color: #5b6e66; font-size: .875rem; font-weight: 500; }
-.industry-tag { font-size: .75rem; padding: 3px 9px; border: 1px solid #d3d9d0; border-radius: 3px; color: #637365; }
-.experience-card h3 { font-size: 1.375rem; font-weight: 500; line-height: 1.4; margin-block: 9px 6px; letter-spacing: -.025em; }
-.job-location { font-size: .8125rem; color: var(--muted); display: flex; align-items: center; gap: 6px; }
-.job-location .icon { height: 14px; width: 14px; }
-.job-summary { color: #526069; margin-top: 17px; font-size: 1rem; }
-.job-details { margin-top: 18px; }
-.job-details summary { display: flex; align-items: center; gap: 12px; width: fit-content; min-height: 36px; font-size: .8125rem; font-weight: 500; color: var(--navy); list-style: none; }
-.job-details summary::-webkit-details-marker { display: none; }
-.job-details summary:hover { color: var(--gold); }
-.job-details .icon { width: 15px; height: 15px; }
-.details-minus, .job-details[open] .details-plus { display: none; }
-.job-details[open] .details-minus { display: block; }
-.job-details ul { font-size: .9375rem; line-height: 1.75; color: var(--muted); margin-block: 8px 0; }
-.job-details li + li { margin-top: 8px; }
+.services { background: #f1f2ee; }
+.services-grid { display: grid; grid-template-columns: .85fr 1.4fr; gap: 8%; align-items: start; }
+.services-intro { position: sticky; top: 125px; }
+.services-intro .button { margin-top: 28px; }
+.service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; list-style: none; padding: 0; margin: 0; }
+.service-list li { border-top: 1px solid #c6cfc9; }
+.service-item { display: flex; align-items: flex-start; gap: 14px; padding-block: 25px; }
+.service-item .icon { color: var(--gold); width: 23px; height: 23px; margin-top: 3px; }
+.service-item h3 { font-size: 1rem; font-weight: 500; line-height: 1.7; }
 .expertise { background: #192e3a; color: #f6f5f0; }
 .expertise .eyebrow, .contact .eyebrow { color: #ceb17c; }
 .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; }
@@ -146,6 +130,15 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
 .expertise-item .icon { color: #ccb17e; width: 26px; height: 26px; margin-bottom: 24px; }
 .expertise-item h3 { font-weight: 500; font-size: 1rem; line-height: 1.4; margin-bottom: 11px; }
 .expertise-item p { color: #bdc6c9; font-size: 1rem; line-height: 1.65; }
+.courses { background: var(--paper); }
+.course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 45px; }
+.course-card { height: 100%; display: flex; flex-direction: column; align-items: flex-start; padding: 32px; background: #fff; border: 1px solid var(--line); }
+.course-topline { display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 24px; color: var(--gold); }
+.course-topline .icon { width: 28px; height: 28px; }
+.course-topline span { font-size: .8125rem; }
+.course-card h3 { font-size: 1.375rem; font-weight: 500; line-height: 1.5; }
+.course-card p { color: var(--muted); margin-block: 12px 26px; }
+.course-card .button { margin-top: auto; }
 .tools { background: #f0f0e9; border-bottom: 1px solid #dedfd5; padding-block: 78px; }
 .tools-grid { display: grid; grid-template-columns: .8fr 1.3fr; gap: 10%; align-items: center; }
 .tools h2 { font-size: 2.75rem; }
@@ -223,7 +216,6 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
   .hero-grid { gap: 5%; grid-template-columns: minmax(0, 1fr) 25%; }
   .industry-grid > div + div { padding-inline-start: 18px; }
   .industry-item { font-size: .875rem; gap: 10px; }
-  .experience-grid { gap: 7%; }
   .expertise-item { padding-inline-end: 17px; }
   .expertise-grid > div:not(:nth-child(4n + 1)) .expertise-item { padding-inline-start: 18px; }
 }
@@ -254,9 +246,8 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
   .industry-grid { grid-template-columns: repeat(2, 1fr); gap: 23px; }
   .industry-grid > div + div { padding-inline-start: 0; border-inline-start: 0; }
   .industry-item { font-size: 1rem; }
-  .experience-grid { grid-template-columns: .75fr 1.1fr; gap: 6%; }
-  .job-topline { align-items: flex-start; flex-direction: column; gap: 6px; }
-  .experience-card h3 { font-size: 1.2rem; }
+  .services-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .services-intro { position: static; }
   .expertise-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .expertise-grid > div:not(:nth-child(4n + 1)) .expertise-item { padding-inline-start: 0; border: 0; }
   .expertise-grid > div:nth-child(even) .expertise-item { padding-inline-start: 28px; border-inline-start: 1px solid #3a4c55; }
@@ -304,22 +295,19 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
   .hero-bottom span + span { gap: 0; }
   .hero-bottom span + span::before { display: none; }
   h2 { font-size: 2.65rem; }
-  .about-grid, .experience-grid, .tools-grid, .education-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .about-grid, .tools-grid, .education-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .about-copy { padding-top: 0; }
   .principle { margin-top: 27px; }
   .industries { margin-top: 45px; padding-top: 25px; }
   .industry-grid { column-gap: 16px; row-gap: 22px; }
   .industry-item { font-size: .875rem; gap: 10px; }
   .industry-item .icon { width: 24px; height: 24px; }
-  .experience-intro { position: static; }
   .section-intro { max-width: 45ch; margin-top: 17px; }
-  .section-ornament { display: none; }
-  .experience-list { padding-inline-start: 21px; }
-  .experience-marker { inset-inline-start: -26px; }
-  .job-topline { flex-direction: row; align-items: center; }
-  .experience-card h3 { font-size: 1.25rem; }
-  .job-summary { margin-top: 14px; }
-  .experience-list > div:last-child .experience-card { padding-bottom: 0; }
+  .service-list, .course-grid { grid-template-columns: minmax(0, 1fr); }
+  .service-item { padding-block: 20px; }
+  .course-grid { margin-top: 29px; gap: 18px; }
+  .course-card { padding: 25px; }
+  .course-card h3 { font-size: 1.25rem; }
   .section-heading { flex-direction: column; gap: 0; }
   .section-heading .section-intro { max-width: 42ch; }
   .expertise-grid { margin-top: 29px; }
@@ -362,7 +350,6 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
   .container { width: calc(100% - 32px); }
   .hero-role { font-size: .8125rem; gap: 8px; }
   .hero-actions .button { padding-inline: 14px; }
-  .job-topline { align-items: flex-start; flex-direction: column; gap: 7px; }
   .expertise-grid { grid-template-columns: 1fr; }
   .expertise-item { min-height: 0; }
   .expertise-grid > div:nth-child(even) .expertise-item { padding-inline-start: 0; border: 0; }
@@ -379,9 +366,9 @@ h1 > span + span { font-style: italic; font-weight: 350; margin-top: 6px; }
   .container { width: 100%; }
   .section-space { padding-block: 30px; }
   .reveal { opacity: 1 !important; transform: none !important; }
-  .experience-intro { position: static; }
+  .services-intro { position: static; }
   .expertise, .contact { background: white; color: var(--navy); }
   .expertise-item p, .contact .section-intro { color: var(--muted); }
-  .experience-card, .degree-card { break-inside: avoid; }
+  .service-list li, .course-card, .degree-card { break-inside: avoid; }
   .expertise-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

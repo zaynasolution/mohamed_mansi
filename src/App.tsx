@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useState } from 'react'
 import { MotionConfig, motion, useReducedMotion, useScroll } from 'motion/react'
 import { content, LANGUAGE_STORAGE_KEY, profile, type Language } from './data/portfolio'
+import { structuredData } from './lib/seo'
 import { Header } from './components/Header'
 import { Icon } from './components/Icon'
 import { Reveal } from './components/Reveal'
@@ -29,6 +30,8 @@ export default function App() {
       'property:og:title': text.meta.title,
       'property:og:description': text.meta.description,
       'property:og:locale': text.meta.locale,
+      'property:og:locale:alternate': content[language === 'en' ? 'ar' : 'en'].meta.locale,
+      'property:og:site_name': text.name,
       'property:og:image:alt': text.meta.imageAlt,
       'name:twitter:title': text.meta.title,
       'name:twitter:description': text.meta.description,
@@ -41,6 +44,8 @@ export default function App() {
     const socialImage = new URL(`${import.meta.env.BASE_URL}social-preview-${language}.png`, window.location.href).href
     document.querySelector('meta[property="og:image"]')?.setAttribute('content', socialImage)
     document.querySelector('meta[name="twitter:image"]')?.setAttribute('content', socialImage)
+    const schema = document.getElementById('portfolio-schema')
+    if (schema) schema.textContent = JSON.stringify(structuredData(language))
   }, [language, text.meta])
 
   useEffect(() => {
@@ -61,7 +66,7 @@ export default function App() {
                 <h1 id="hero-title"><span>{text.nameLines[0]}</span><span>{text.nameLines[1]}<span className="name-period" aria-hidden="true">.</span></span></h1>
                 <p className="hero-role">{text.roles[0]}<span aria-hidden="true" className="role-separator" />{text.roles[1]}</p>
                 <p className="hero-description">{text.hero.introduction}</p>
-                <div className="hero-actions"><a className="button button-primary" href="#experience">{text.hero.experience}</a><a className="button button-secondary" href="#contact"><Icon name="mail" />{text.hero.contact}</a></div>
+                <div className="hero-actions"><a className="button button-primary" href="#services">{text.hero.services}</a><a className="button button-secondary" href="#contact"><Icon name="mail" />{text.hero.contact}</a></div>
               </div>
               <figure className="hero-figure">
                 <div className="hero-image-frame"><img src={`${import.meta.env.BASE_URL}${profile.heroImage}`} width="360" height="400" alt={text.hero.imageAlt} fetchPriority="high" /></div>
@@ -85,10 +90,10 @@ export default function App() {
           </div>
         </section>
 
-        <section id="experience" className="experience section-space" aria-labelledby="experience-title">
-          <div className="container experience-grid">
-            <Reveal className="experience-intro"><p className="eyebrow">{text.experience.eyebrow}</p><h2 id="experience-title">{text.experience.title}</h2><p className="section-intro">{text.experience.introduction}</p><span className="section-ornament" aria-hidden="true" /></Reveal>
-            <div className="experience-list">{text.experience.items.map((job) => <Reveal key={job.id}><article className="experience-card"><div className="experience-marker" aria-hidden="true" /><div className="job-topline"><p className="job-role">{job.role}</p><span className="industry-tag">{job.industry}</span></div><h3>{job.company}</h3><p className="job-location"><Icon name="pin" />{job.location}</p><p className="job-summary">{job.summary}</p><details className="job-details"><summary>{text.experience.details}<span className="details-plus"><Icon name="plus" /></span><span className="details-minus"><Icon name="minus" /></span></summary><ul>{job.responsibilities.map((item) => <li key={item}>{item}</li>)}</ul></details></article></Reveal>)}</div>
+        <section id="services" className="services section-space" aria-labelledby="services-title">
+          <div className="container services-grid">
+            <Reveal className="services-intro"><p className="eyebrow">{text.services.eyebrow}</p><h2 id="services-title">{text.services.title}</h2><p className="section-intro">{text.services.introduction}</p><a className="button button-primary" href="#contact">{text.services.action}</a></Reveal>
+            <ul className="service-list">{text.services.items.map((service) => <li key={service.title}><Reveal className="service-item"><Icon name={service.icon} /><h3>{service.title}</h3></Reveal></li>)}</ul>
           </div>
         </section>
 
@@ -96,6 +101,13 @@ export default function App() {
           <div className="container">
             <Reveal className="section-heading"><div><p className="eyebrow">{text.expertise.eyebrow}</p><h2 id="expertise-title">{text.expertise.title}</h2></div><p className="section-intro">{text.expertise.introduction}</p></Reveal>
             <div className="expertise-grid">{text.expertise.items.map((item, index) => <Reveal key={item.title} delay={(index % 4) * 0.035}><article className="expertise-item"><Icon name={item.icon} /><h3>{item.title}</h3><p>{item.description}</p></article></Reveal>)}</div>
+          </div>
+        </section>
+
+        <section id="courses" className="courses section-space" aria-labelledby="courses-title">
+          <div className="container">
+            <Reveal className="section-heading"><div><p className="eyebrow">{text.courses.eyebrow}</p><h2 id="courses-title">{text.courses.title}</h2></div><p className="section-intro">{text.courses.introduction}</p></Reveal>
+            <div className="course-grid">{text.courses.items.map((course) => <Reveal key={course.title}><article className="course-card"><div className="course-topline"><Icon name={course.icon} /><span>{course.category}</span></div><h3>{course.title}</h3><p>{course.description}</p><a className="button button-secondary" href={`mailto:${profile.email}?subject=${encodeURIComponent(`${text.courses.subject}: ${course.title}`)}`} aria-label={`${text.courses.action}: ${course.title}`}><Icon name="mail" />{text.courses.action}</a></article></Reveal>)}</div>
           </div>
         </section>
 
